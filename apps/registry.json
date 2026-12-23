@@ -225,6 +225,15 @@
       "category": "data",
       "type": "functional",
       "version": "1.0"
+    },
+    {
+      "id": "nano",
+      "name": "Nano (XNO)",
+      "icon": "🔷",
+      "description": "Nano network block count and an optional wallet balance",
+      "category": "finance",
+      "type": "functional",
+      "version": "1.0"
     }
   ]
 }

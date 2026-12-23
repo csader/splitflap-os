@@ -1,0 +1,25 @@
+{
+  "id": "nano",
+  "name": "Nano (XNO)",
+  "icon": "🔷",
+  "description": "Nano network block count and an optional wallet balance",
+  "category": "finance",
+  "type": "functional",
+  "version": "1.0",
+  "refresh_interval": 60,
+  "loop_delay": 8,
+  "settings": [
+    {
+      "key": "nano_account",
+      "label": "Nano address to watch (optional)",
+      "type": "text",
+      "default": ""
+    },
+    {
+      "key": "nano_rpc_url",
+      "label": "Nano node RPC URL",
+      "type": "text",
+      "default": "https://nanoslo.0x.no/proxy"
+    }
+  ]
+}
